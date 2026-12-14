@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gowri | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+:root {
+    --pink: #ec4899;
+    --purple: #7438d5;
+    --aqua: #06b6d4;
+    --dark: #171536;
+}
+
+body {
+    color: var(--dark);
+    background: white;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 12px #ddd;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: var(--purple);
+    font-size: 27px;
+}
+
+nav h2 span {
+    color: var(--pink);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--pink);
+}
+
+/* HOME */
+.hero {
+    background: linear-gradient(120deg, #171536, #492477, #087f91);
+    color: white;
+    padding: 75px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.hero h3 {
+    color: #f9a8d4;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #67e8f9;
+}
+
+.hero p {
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 20px;
+    color: #eee;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 9px;
+    background: linear-gradient(90deg, #ec4899, #9333ea);
+    color: white;
+    text-decoration: none;
+    margin: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn.aqua {
+    background: linear-gradient(90deg, #06b6d4, #6366f1);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px #0004;
+}
+
+/* PROFILE */
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #67e8f9;
+    box-shadow: 0 0 30px #ec4899;
+    background: white;
+}
+
+.profile label {
+    display: block;
+    margin: 15px;
+    color: #67e8f9;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.profile input {
+    width: 300px;
+    color: white;
+}
+
+/* SECTIONS */
+section {
+    padding: 50px 9%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+section h2 span {
+    color: var(--purple);
+}
+
+.about {
+    background: #f4edff;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.details, .cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.details div {
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    border-left: 4px solid var(--pink);
+}
+
+/* SKILLS */
+.skill {
+    background: linear-gradient(135deg, #fce7f3, #cffafe);
+    padding: 23px;
+    width: 135px;
+    border-radius: 14px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.skill:hover {
+    transform: translateY(-7px);
+}
+
+/* PROJECTS */
+.project {
+    background: white;
+    border: 1px solid #e9d5ff;
+    border-radius: 15px;
+    padding: 25px;
+    width: 30%;
+    min-width: 190px;
+    box-shadow: 0 5px 15px #ddd8;
+}
+
+.project h3 {
+    color: var(--purple);
+    margin-bottom: 12px;
+}
+
+.project p {
+    line-height: 1.7;
+}
+
+.project a {
+    color: var(--pink);
+    display: inline-block;
+    margin-top: 12px;
+}
+
+/* INTERNSHIP */
+.internship {
+    background: linear-gradient(120deg, #fce7f3, #cffafe);
+    max-width: 450px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    line-height: 1.8;
+}
+
+/* CONTACT */
+.contact {
+    background: linear-gradient(120deg, #fce7f3, #cffafe);
+}
+
+.contact-box {
+    max-width: 500px;
+    background: white;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    line-height: 2.2;
+}
+
+/* FOOTER */
+footer {
+    background: #211747;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer span {
+    color: #67e8f9;
+}
+
+/* MOBILE */
+@media(max-width:650px) {
+    nav {
+        justify-content: center;
+    }
+
+    nav div {
+        text-align: center;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 13px;
+    }
+
+    .hero {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .project {
+        width: 100%;
+    }
+
+    section {
+        padding: 40px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <h2>Gowri<span>.</span></h2>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+<div class="hero" id="home">
+
+    <div>
+        <h3>Hello, Welcome! 👋</h3>
+        <h1>I'm <span>Gowri</span></h1>
+        <h2>Computer Science Student</h2>
+
+        <p>
+            I am passionate about programming,
+            web designing and learning new technologies.
+            Aspiring to become a Software Developer.
+        </p>
+
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn aqua">Contact Me</a>
+
+        <br>
+
+        <!-- RESUME VIEW AND DOWNLOAD -->
+        <a href=" C:\Users\STAT-35\Desktop\gowri html\gowri_Resume_compressed.pdf"
+           target="_blank"
+           rel="noopener"
+           class="btn">
+            📄 View Resume
+           
+        </a>
+    </div>
+
+    <!-- PROFILE PHOTO -->
+    <div class="profile">
+
+        <img id="myPhoto"
+             src="C:\Users\STAT-35\Desktop\gowri html\IMG-20260224-WA0045.jpg"
+             alt="Gowri Profile Photo">
+    </div>
+
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <h2>About <span>Me</span></h2>
+
+    <p>
+        Hi! I am Yalala Gowri, a B.Sc Computer Science
+        student at Maris Stella College, Vijayawada.
+        I am interested in programming, website designing
+        and software development. I enjoy learning new
+        technologies and improving my technical knowledge.
+    </p>
+
+    <div class="details">
+        <div>🎓 B.Sc Computer Science</div>
+        <div>🏫 Maris Stella College</div>
+        <div>📍 Vijayawada, India</div>
+        <div>📅 Graduation: 2027</div>
+        <div>⭐ Degree Percentage: 84%</div>
+    </div>
+
+    <h3 style="margin-top:25px">Education Details</h3>
+
+    <p>
+        Intermediate – MPC | 72% | 2024
+        <br>
+        SSC – 63% | 2022
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <h2>My Technical <span>Skills</span></h2>
+
+    <div class="cards">
+        <div class="skill">🐍 Python</div>
+        <div class="skill">☕ Java</div>
+        <div class="skill">💻 C Programming</div>
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section class="about" id="projects">
+
+    <h2>My <span>Projects</span></h2>
+
+    <div class="cards">
+
+        <div class="project">
+            <h3>🌐 Cocovelle</h3>
+            <p>
+                WordPress website design and development.
+                Customized web pages and managed website content.
+            </p>
+            <a href="https://cocovelle.wordpress.com/"
+               target="_blank">View Project ↗</a>
+        </div>
+
+        <div class="project">
+            <h3>💗 Personal Portfolio</h3>
+            <p>
+                A personal website showcasing my education,
+                technical skills and projects.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERNSHIP -->
+<section>
+
+    <h2>My <span>Internship</span></h2>
+
+    <div class="internship">
+        <h3>🏢 VXL IT Solutions</h3>
+        <p>Future Java Programming</p>
+        <p>Vijayawada | 45 Days</p>
+    </div>
+
+</section>
+
+<!-- STRENGTHS -->
+<section class="about">
+
+    <h2>Personal <span>Strengths</span></h2>
+
+    <div class="cards">
+        <div class="skill">✨ Quick Learner</div>
+        <div class="skill">💪 Hardworking</div>
+    </div>
+
+    <h3 style="margin-top:25px">Languages Known</h3>
+    <p>English | Telugu</p>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2>Contact <span>Me</span></h2>
+
+    <div class="contact-box">
+        <p>📧 yalalagowri46@gmail.com</p>
+        <p>📍 Vijayawada, yanamal kudhuru hp gas gudown road Andhra Pradesh</p>
+
+        <a href="mailto:yalalagowri46@gmail.com"
+           class="btn">✉ Get In Touch</a>
+    </div>
+
+</section> {
+
+    const file = event.target.files[0];
+
+    if (file && file.type.startsWith("image/")) {
+        myPhoto.src = URL.createObjectURL(file);
+    }
+
+});
+</script>
+
+</body>
+</html>
